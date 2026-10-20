@@ -240,6 +240,7 @@ unset __conda_setup
 # <<< conda initialize <<<
 
 command -v eksctl >/dev/null && . <(eksctl completion zsh)
+command -v woodpecker-cli >/dev/null && . <(woodpecker-cli completion zsh)
 
 export PATH=$PATH:/usr/local/cuda-12.1/bin/
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/cuda-12.1/lib64/
