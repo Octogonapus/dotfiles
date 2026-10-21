@@ -171,7 +171,11 @@ export PATH=$PATH:$HOME/bin/:$HOME/liquibase/:$HOME/go/bin/
 
 export AVR_BIN_DIR=$HOME/avr8-gnu-toolchain-linux_x86_64/bin/
 
-[[ -f /home/linuxbrew/.linuxbrew/bin/brew ]] && eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+if [[ -x /home/linuxbrew/.linuxbrew/bin/brew ]]; then
+  eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+  # Prefer OS binaries; Homebrew pulls in its own curl, etc. as dependencies
+  path=(${path:#/home/linuxbrew/.linuxbrew/*} /home/linuxbrew/.linuxbrew/bin /home/linuxbrew/.linuxbrew/sbin)
+fi
 
 complete -C aws_completer aws
 
