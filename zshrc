@@ -464,10 +464,10 @@ kill_all_docker_containers() {
 
 # !! Contents within this block are managed by juliaup !!
 
-path=('/home/salmon/.juliaup/bin' $path)
+path=("$HOME/.juliaup/bin" $path)
 export PATH
 # Tab completion for juliaup and julia channel selection
-[ -f "/home/salmon/.julia/juliaup/completions/zsh.zsh" ] && source "/home/salmon/.julia/juliaup/completions/zsh.zsh"
+[ -f "$HOME/.julia/juliaup/completions/zsh.zsh" ] && source "$HOME/.julia/juliaup/completions/zsh.zsh"
 
 # <<< juliaup initialize <<<
 
@@ -662,7 +662,7 @@ fi
 #zprof
 
 # opencode
-export PATH=/home/salmon/.opencode/bin:$PATH
+export PATH="$HOME/.opencode/bin:$PATH"
 
 # dcg: warn if hook was silently removed from Claude Code settings
 if command -v dcg &>/dev/null && command -v jq &>/dev/null; then
@@ -674,7 +674,7 @@ if command -v dcg &>/dev/null && command -v jq &>/dev/null; then
 fi
 
 # bun completions
-[ -s "/home/salmon/.bun/_bun" ] && source "/home/salmon/.bun/_bun"
+[ -s "$HOME/.bun/_bun" ] && source "$HOME/.bun/_bun"
 
 # bun
 export BUN_INSTALL="$HOME/.bun"

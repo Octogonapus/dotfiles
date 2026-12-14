@@ -1,8 +1,8 @@
 #!/bin/sh
 set -e
 
-/home/salmon/git/dotfiles/aikido_pre_commit.sh
-/home/salmon/git/dotfiles/check_git_permissions_match.sh
+"$HOME/git/dotfiles/aikido_pre_commit.sh"
+"$HOME/git/dotfiles/check_git_permissions_match.sh"
 
 if [ -f .pre-commit-config.yaml ] && command -v pre-commit >/dev/null 2>&1; then
   pre-commit run --hook-stage pre-commit

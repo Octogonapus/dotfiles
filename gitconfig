@@ -77,13 +77,13 @@
 	renames = true
 
 [diff "image"]
-	command = /home/salmon/git/git-diff-image/git_diff_image
+	command = "\"$HOME/git/git-diff-image/git_diff_image\""
 
 [safe]
-	directory = /home/salmon/git/bcc
-	directory = /home/salmon/git/bcc/libbpf-tools/blazesym
-	directory = /home/salmon/git/bcc/src/cc/libbpf
-	directory = /home/salmon/git/bcc/libbpf-tools/bpftool
+	directory = ~/git/bcc
+	directory = ~/git/bcc/libbpf-tools/blazesym
+	directory = ~/git/bcc/src/cc/libbpf
+	directory = ~/git/bcc/libbpf-tools/bpftool
 
 [include]
 	path = .gitconfig_local/wsl.inc
