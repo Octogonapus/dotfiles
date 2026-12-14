@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 
 alias op=op.exe
+export BROWSER="/mnt/c/Program Files/Google/Chrome/Application/chrome.exe"
 
 [[ -f "$HOME/.agent-bridge.sh" ]] && source "$HOME/.agent-bridge.sh"
 
